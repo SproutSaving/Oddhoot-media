@@ -14,6 +14,22 @@
       "alt": "The OddHoot owl: a yellow and charcoal owl with angular eyebrows wearing headphones.",
       "caption": "",
       "sources": []
+    },
+    {
+      "id": "listing-not-rating-a",
+      "file": "assets/listing-not-rating-a-1c38b23daf22.png",
+      "sha256": "1c38b23daf22f5768f131e4009fef6a2a994b1b163de752cec26b7baff51e11f",
+      "bytes": 74106,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic on charcoal. Large headline: A listing is not a rating. Below: Ratings are earned, not purchased. The OddHoot owl and oddhoot.com.",
+      "caption": "A listing on OddHoot is not a rating. Every company we cover is currently Not Yet Rated: a Hootmark requires complete evidence dimensions and a validated, published methodology, and neither exists yet. No recognition mark can be bought. Our Evidence Standard: https://oddhoot.com/standards/",
+      "sources": [
+        "https://oddhoot.com/standards/"
+      ]
     }
   ]
 }
