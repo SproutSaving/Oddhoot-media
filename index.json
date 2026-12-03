@@ -146,6 +146,86 @@
         "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/ampx-2026x11x03x8kex991.htm",
         "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/0001899287-26-000069-index.htm"
       ]
+    },
+    {
+      "id": "intel-textron-pure-play",
+      "file": "assets/intel-textron-pure-play-7e9dc9b34c5b.png",
+      "sha256": "7e9dc9b34c5bd0940b2aaa1d024eee41b2858b55123045dbc624af4f8e5957a2",
+      "bytes": 83375,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic with the OddHoot owl. Divestiture: Textron agreed to sell its Industrial segment for $1.2B. It says it will then be pure-play aerospace and defense. Textron Form 8-K. oddhoot.com.",
+      "caption": "Textron's Form 8-K says it agreed on Nov 18, 2026 to sell its Industrial segment (Kautex and Textron Specialized Vehicles) to an affiliate of funds managed by Kingswood Capital Management for $1.2 billion in cash, subject to customary adjustments. Textron says it would then be a pure-play aerospace and defense company aligned to its core businesses of Textron Aviation, Bell and Textron Systems. Closing is expected in the first half of 2027, subject to regulatory and other conditions. Filing: https://www.sec.gov/Archives/edgar/data/217346/000110465926129345/tm2629751d1_8k.htm More on OddHoot: https://oddhoot.com/intel/textron/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/217346/000110465926129345/tm2629751d1_8k.htm"
+      ]
+    },
+    {
+      "id": "intel-redcat-target-withdrawn",
+      "file": "assets/intel-redcat-target-withdrawn-1c0b541bcc48.png",
+      "sha256": "1c0b541bcc48dc1fd0b01b3fdfd6ca999b57c0ab96ca9f216ac261dd49c174bb",
+      "bytes": 84064,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic with the OddHoot owl. Outlook: Red Cat withdrew its full-year 2026 revenue target. It cited slower funding and awards and Drone Dominance Gauntlet II. Red Cat Q3 release. oddhoot.com.",
+      "caption": "Red Cat's third-quarter 2026 results release (furnished with Form 8-K) says it no longer expects to achieve its previously announced full-year 2026 revenue target and is withdrawing it. The company says anticipated funding and contract awards progressed more slowly than expected since August, and that the outcome of the Drone Dominance program's Gauntlet II removed an anticipated contributor to its near-term revenue outlook. Release: https://www.sec.gov/Archives/edgar/data/748268/000162828026074169/rcat-20261116xexx991a.htm More on OddHoot: https://oddhoot.com/intel/red-cat/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/748268/000162828026074169/rcat-20261116xexx991a.htm"
+      ]
+    },
+    {
+      "id": "intel-ondas-q3-revenue",
+      "file": "assets/intel-ondas-q3-revenue-175a9418bc28.png",
+      "sha256": "175a9418bc28d2c6b55b7ef723b29ca9a736941498614c66000e2e409de93753",
+      "bytes": 80944,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic with the OddHoot owl. Large yellow figure: $167.5M. Ondas third-quarter 2026 revenue, up 100% from Q2. Includes acquisitions. Ondas Q3 release. oddhoot.com.",
+      "caption": "Ondas reported third-quarter 2026 revenue of $167.5 million, up 100% sequentially from $83.8 million in the second quarter, in its Nov 12, 2026 results release furnished with Form 8-K. Revenue was more than 16-fold the $10.1 million of a year earlier; on a pro forma organic basis, which assumes the businesses owned in Q3 2026 were also owned in Q3 2025, it grew 64% year over year. The company says growth reflects both organic growth and acquired businesses. It reports a backlog of $835 million and raised its full-year 2026 revenue target to at least $550 million, a company forecast. Release: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm More on OddHoot: https://oddhoot.com/intel/ondas/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm"
+      ]
+    },
+    {
+      "id": "intel-aevex-q3-revenue",
+      "file": "assets/intel-aevex-q3-revenue-a63c80b32719.png",
+      "sha256": "a63c80b32719d41e52f9f6a2915f276ee0249a326f821799d3ebd3e7b291e85c",
+      "bytes": 78787,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic with the OddHoot owl. Large yellow figure: $189.7M. AEVEX third-quarter 2026 revenue, up 56.5% year over year. AEVEX Q3 release. oddhoot.com.",
+      "caption": "AEVEX reported third-quarter 2026 revenue of $189.7 million, up 56.5% from $121.2 million a year earlier, with a net loss of $16.8 million, in its results release furnished with Form 8-K. The company attributes the increase primarily to $59.3 million of higher Airborne Systems revenue and $12.4 million of higher Maritime Systems revenue driven by its Sep 8, 2026 acquisition of BlackSea Technologies, partly offset by lower Global Solutions revenue. Release: https://www.sec.gov/Archives/edgar/data/2096300/000119312526460685/d733112dex991.htm More on OddHoot: https://oddhoot.com/intel/aevex/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/2096300/000119312526460685/d733112dex991.htm"
+      ]
+    },
+    {
+      "id": "intel-axon-skydio-cash",
+      "file": "assets/intel-axon-skydio-cash-7d4e1c88a0cb.png",
+      "sha256": "7d4e1c88a0cbeaf44ef5ab527941bee03d7a05c89d6b674178c8400da38db7ea",
+      "bytes": 84015,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic with the OddHoot owl. Large yellow figure: $1.2B. Axon\u2019s added minority investment in Skydio, now expected to be about 90% cash. Up from about 60%. Axon Form 8-K. oddhoot.com.",
+      "caption": "Axon's Form 8-K reports that on Nov 13, 2026 it elected, and Skydio agreed, to settle the tender offer and secondary purchases for its incremental minority investment in Skydio entirely in cash. Axon now expects about 90% of the approximately $1.2 billion aggregate consideration to be paid in cash, up from about 60%. It is a minority investment, not an acquisition. Filing: https://www.sec.gov/Archives/edgar/data/1069183/000162828026074663/axon-20261113.htm More on OddHoot: https://oddhoot.com/intel/axon/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1069183/000162828026074663/axon-20261113.htm"
+      ]
     }
   ]
 }
