@@ -113,6 +113,39 @@
       "sources": [
         "https://www.sec.gov/Archives/edgar/data/2092574/000119312526463663/swmr-20260930.htm"
       ]
+    },
+    {
+      "id": "intel-dedrone-tsa-cuas-v2",
+      "file": "assets/intel-dedrone-tsa-cuas-v2-af8375d686a1.png",
+      "sha256": "af8375d686a145daf19fe03c133378d2a691e5e36098410f9f02af257e688d1a",
+      "bytes": 74688,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic with the OddHoot owl. Large yellow figure: $5.2M TSA order for Dedrone sensors and software that detect and track unauthorized drones. USAspending. oddhoot.com.",
+      "caption": "USAspending.gov records a $5.2M Transportation Security Administration order (70T05026F6116N004), signed Sep 28, 2026, with Dedrone Defense LLC, whose parent is listed as Axon Enterprise, for counter-unmanned aircraft systems: fixed and mobile radio-frequency-based sensors and software used to detect, track, classify and localize unauthorized drones and their pilots. It is an order under a DHS multiple-award contract, and its full value is obligated. Record: https://www.usaspending.gov/award/CONT_AWD_70T05026F6116N004_7013_70RDA226D00000001_7001 More on OddHoot: https://oddhoot.com/intel/axon/",
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_AWD_70T05026F6116N004_7013_70RDA226D00000001_7001"
+      ]
+    },
+    {
+      "id": "intel-amprius-quantum-systems-v3",
+      "file": "assets/intel-amprius-quantum-systems-v3-d84773a14411.png",
+      "sha256": "d84773a14411118d3abcb35da10b19943bd0a7a5cf519f1620f321a4a7747771",
+      "bytes": 94271,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic with the OddHoot owl. Batteries: Amprius says Quantum Systems is deploying more of its battery cells. In its Vector and Twister ISR platforms. Amprius Form 8-K. oddhoot.com.",
+      "caption": "Amprius, a maker of silicon-anode lithium-ion batteries, says in its third-quarter 2026 results release (furnished with Form 8-K) that it expanded its relationship with Quantum Systems, which it describes as a German developer of autonomous unmanned systems, with increased deployment of Amprius cells across Quantum's Vector and Twister ISR (intelligence, surveillance and reconnaissance) platforms. This is Amprius's own statement; it gives no volumes or contract value. Release: https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/ampx-2026x11x03x8kex991.htm More on OddHoot: https://oddhoot.com/intel/amprius/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/ampx-2026x11x03x8kex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/0001899287-26-000069-index.htm"
+      ]
     }
   ]
 }
