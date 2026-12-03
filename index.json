@@ -1,0 +1,19 @@
+{
+  "schema": "oddhoot.public-media.v1",
+  "assets": [
+    {
+      "id": "canonical-owl-800",
+      "file": "assets/canonical-owl-800-41c20ec576ee.png",
+      "sha256": "41c20ec576ee4bc29bbab8ca73aa46c4465fea6442a10d261b8f30d8d1257192",
+      "bytes": 28577,
+      "mime": "image/png",
+      "size": [
+        800,
+        731
+      ],
+      "alt": "The OddHoot owl: a yellow and charcoal owl with angular eyebrows wearing headphones.",
+      "caption": "",
+      "sources": []
+    }
+  ]
+}
