@@ -30,6 +30,89 @@
       "sources": [
         "https://oddhoot.com/standards/"
       ]
+    },
+    {
+      "id": "intel-archer-boeing-closing",
+      "file": "assets/intel-archer-boeing-closing-0fde89f55107.png",
+      "sha256": "0fde89f55107b3c2d36ee5eebb5c29320eb3d7e81e71adb38fa744874855aa8a",
+      "bytes": 100511,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic. Acquisition: Archer completed its acquisition of Wisk, SkyGrid and Insitu from Boeing. Insitu: a manufacturer of unmanned aircraft systems. Dec 1, 2026, Archer Form 8-K. oddhoot.com.",
+      "caption": "Archer Aviation completed its acquisition of Wisk (autonomous aviation), SkyGrid (airspace integration and air traffic management) and Insitu (unmanned aircraft systems) from Boeing on Dec 1, 2026, its Form 8-K reports. Archer issued Boeing 155,306,835 Class A shares and two warrants for 32,266,391 shares each. Boeing Emirates will close separately, subject to UAE regulatory clearances. Filing: https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/tm2630902d1_8k.htm More on OddHoot: https://oddhoot.com/intel/archer-aviation/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/tm2630902d1_8k.htm"
+      ]
+    },
+    {
+      "id": "intel-motorola-brinc",
+      "file": "assets/intel-motorola-brinc-0c94a097d9a5.png",
+      "sha256": "0c94a097d9a5c613ede3f7d829a8ac01f5cb97a1d71f1bda2aff252c3f935af4",
+      "bytes": 68423,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic. Large yellow figure: $100M. Motorola Solutions\u2019 strategic investment in BRINC Drones. Motorola Solutions Form 10-Q. oddhoot.com.",
+      "caption": "Motorola Solutions' Form 10-Q for the quarter ended Oct 3, 2026 says it paid $100 million on July 1, 2026 for a strategic investment in equity securities of BRINC Drones, which it calls a leader in public safety drone technology. Motorola carries it at cost adjusted for observable price changes, and recorded $12 million of such gains on BRINC in the nine months to Oct 3, 2026. It is an equity investment, not an acquisition. Filing: https://www.sec.gov/Archives/edgar/data/68505/000006850526000044/msi-20261003.htm More on OddHoot: https://oddhoot.com/intel/motorola-solutions/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/68505/000006850526000044/msi-20261003.htm"
+      ]
+    },
+    {
+      "id": "intel-opt-nauticus-wamv",
+      "file": "assets/intel-opt-nauticus-wamv-f33716d9e01e.png",
+      "sha256": "f33716d9e01ec3877959c956c13b535fc4f14810b266c5c40e5a166d7abc7bb1",
+      "bytes": 93664,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic. Proposed sale: Ocean Power Technologies signed an LOI to sell WAM-V to Nauticus Robotics. Non-binding letter of intent. OPT and Nauticus 8-Ks. oddhoot.com.",
+      "caption": "Ocean Power Technologies signed a non-binding letter of intent, dated Nov 20, 2026, to sell its WAM-V unmanned surface vessel business to Nauticus Robotics. Under the LOI, OPT would receive $8.0 million in Nauticus Series C convertible preferred stock at closing, plus up to $2.0 million in additional cash payments. An LOI is not a completed sale. OPT release: https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/ex99-1.htm More on OddHoot: https://oddhoot.com/intel/ocean-power-technologies/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/0001493152-26-054056-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000177/kitt-20261123.htm"
+      ]
+    },
+    {
+      "id": "intel-anduril-nnsa-cuas-v2",
+      "file": "assets/intel-anduril-nnsa-cuas-v2-ee84427d70ba.png",
+      "sha256": "ee84427d70ba46c814982c26bb041fdce5e6017452b2ee53c83fcd721ada6652",
+      "bytes": 92643,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic with the OddHoot owl. Large yellow figure: $42.7M obligated on Anduril\u2019s Energy Department counter-UAS contract, up to $140.0M with options. Committed, not necessarily paid. USAspending, retrieved Dec 3, 2026. oddhoot.com.",
+      "caption": "USAspending.gov records $42.7M obligated across 5 task orders under Department of Energy contract 89233126DNA000072 with Anduril Industries, awarded by an NNSA contracting office to procure counter uncrewed aircraft systems, with five years of support and maintenance, for four sites. The contract is valued at up to $140.0M including all options, a ceiling rather than funding. USAspending also records $13.9M in outlays on those task orders. An obligation is a binding commitment to spend, not necessarily a payment. Data retrieved Dec 3, 2026. Record: https://www.usaspending.gov/award/CONT_IDV_89233126DNA000072_8900 More on OddHoot: https://oddhoot.com/intel/anduril/",
+      "sources": [
+        "https://www.usaspending.gov/award/CONT_IDV_89233126DNA000072_8900",
+        "https://www.usaspending.gov/?glossary=obligation"
+      ]
+    },
+    {
+      "id": "intel-swarmer-vataga",
+      "file": "assets/intel-swarmer-vataga-b3335319a636.png",
+      "sha256": "b3335319a636bcfcb2e155656070a6273e4c247afaaed9da74599bab7cbf5c0c",
+      "bytes": 87081,
+      "mime": "image/png",
+      "size": [
+        1200,
+        1200
+      ],
+      "alt": "OddHoot graphic with the OddHoot owl. Acquisition: Swarmer acquired Vataga Drone\u2019s drone designs. Vataga, in Kyiv, develops interceptor drones. Swarmer Form 10-Q. oddhoot.com.",
+      "caption": "Swarmer's Form 10-Q reports that on Nov 10, 2026 it completed the acquisition of a newly formed Ukrainian company holding intellectual property of Vataga Drone, a Kyiv-based developer of first-person view (FPV) and interceptor drones, including airframe designs and manufacturing documentation. Consideration: $0.5 million in cash and 393,701 shares, plus a potential earnout. Vataga Drone will continue to operate as an independent manufacturer. Filing: https://www.sec.gov/Archives/edgar/data/2092574/000119312526463663/swmr-20260930.htm More on OddHoot: https://oddhoot.com/intel/swarmer/",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/2092574/000119312526463663/swmr-20260930.htm"
+      ]
     }
   ]
 }
